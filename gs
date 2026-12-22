@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 266666666,
-  "latestVersionName": "1.1.0.8.8.8.8",
+  "latestVersionCode": 50020133,
+  "latestVersionName": "4.0.05.1217.03",
   "updateUrl": "https://powermodapks.com/moviebox/",
   "releaseNotes": "• New features added!\n• Performance improvements.\n• Bug fixes and stability enhancements.",
-  "forceUpdate": True
+  "forceUpdate": false
 }
